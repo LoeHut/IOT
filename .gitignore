@@ -1,0 +1,3 @@
+.streamlit/secrets.toml
+data_sensor.tmp.csv
+__pycache__/
